@@ -70,7 +70,7 @@ Full write-ups, timelines and evidence links: [`reports/`](reports/).
 |---|---|---|
 | PortSwigger Web Security Academy | anamorsyai@gmail.com | **107 of 279 labs (38%)** — Apprentice 47/64, Practitioner 58/175, Expert 2/40. Level: Newbie (17 more labs to Apprentice). Strongest: SQL injection 42/51, CSRF 41/46, Clickjacking 15/19, Server-side vulnerabilities 32/52. No certifications yet — not ready for the Burp Suite Certified Practitioner exam. |
 | TryHackMe | [anamorsyai](https://tryhackme.com/p/anamorsyai) | **[PATHFINDER]**, Level 3 [0x3], Top 35% — 944 points, 12 rooms completed, 4 badges (3 Day Streak, Raffle Royalty, Webbed, First Four). Joined Mar 2025. Rooms: How Websites Work, DNS in Detail, What is Networking?, Offensive Security Intro, Defensive Security Intro, Careers in Cyber, XSS, Hydra, HTTP in Detail, Nmap Live Host Discovery. Path: Web Fundamentals (Legacy). |
-| HackTheBox | anamorsyai@gmail.com | Sign-in pending — cloud IP rate-limited by HTB; retrying from the phone browser |
+| HackTheBox | [moelmorsy](https://app.hackthebox.com/users/4319053) | Fresh account (joined Dec 2026) — Level 3, 89/221 XP, Rank Beginner. **0 machines owned, 0 challenges completed yet** — no badges or activity so far. |
 
 ## Publications
 
