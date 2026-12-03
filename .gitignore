@@ -1,0 +1,20 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Build / tooling
+node_modules/
+__pycache__/
+*.pyc
+
+# Never commit unredacted evidence: raw PoC captures, live tokens,
+# credentials or internal screenshots belong outside this repo.
+# Only redacted, reviewed material goes under assets/.
+*.key
+*.pem
+credentials*.json
+*-unredacted.*
+*-raw.*

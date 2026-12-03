@@ -1,0 +1,298 @@
+
+    _       __                       __       __  
+   (_)___  / /____  _________ ______/ /______/ /_ 
+  / / __ \/ __/ _ \/ ___/ __ '/ ___/ __/ ___/ __ \
+ / / / / / /_/  __/ /  / /_/ / /__/ /_(__  ) / / /
+/_/_/ /_/\__/\___/_/   \__,_/\___/\__/____/_/ /_/
+
+		projectdiscovery.io
+
+[[34mINF[0m] Current interactsh version 1.4.1 ([92mlatest[0m)
+[[34mINF[0m] Listing 1 payload for OOB Testing
+[[34mINF[0m] dbrbk3orgo2ps95ukjgg41ci6fqxe9nki.oast.site
+[[33mWRN[0m] Server https://oast.site publishes no IPv6 (AAAA) records; interactions from IPv6-only sources will be missed
+[dBRbk3oRgo2ps95ukjgg41ci6fqxe9nki] Received DNS interaction (A) from 45.240.40.2 at 2026-11-13 07:24:34
+-----------
+DNS Request
+-----------
+
+;; opcode: QUERY, status: NOERROR, id: 39035
+;; flags:; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version 0; flags:; udp: 1232
+
+;; QUESTION SECTION:
+;dBRbk3oRgo2ps95ukjgg41ci6fqxe9nki.oAST.SiTe.	IN	 A
+
+
+------------
+DNS Response
+------------
+
+;; opcode: QUERY, status: NOERROR, id: 39035
+;; flags: qr aa; QUERY: 1, ANSWER: 1, AUTHORITY: 2, ADDITIONAL: 2
+
+;; QUESTION SECTION:
+;dBRbk3oRgo2ps95ukjgg41ci6fqxe9nki.oAST.SiTe.	IN	 A
+
+;; ANSWER SECTION:
+dBRbk3oRgo2ps95ukjgg41ci6fqxe9nki.oAST.SiTe.	3600	IN	A	178.128.16.97
+
+;; AUTHORITY SECTION:
+dBRbk3oRgo2ps95ukjgg41ci6fqxe9nki.oAST.SiTe.	3600	IN	NS	ns1.oast.site.
+dBRbk3oRgo2ps95ukjgg41ci6fqxe9nki.oAST.SiTe.	3600	IN	NS	ns2.oast.site.
+
+;; ADDITIONAL SECTION:
+ns1.oast.site.	3600	IN	A	178.128.16.97
+ns2.oast.site.	3600	IN	A	178.128.16.97
+
+
+[DbRBK3oRgo2pS95UkjGG41ci6fQXE9nki] Received DNS interaction (A) from 172.253.198.210 at 2026-11-13 07:26:47
+-----------
+DNS Request
+-----------
+
+;; opcode: QUERY, status: NOERROR, id: 42722
+;; flags: cd; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;DbRBK3oRgo2pS95UkjGG41ci6fQXE9nki.oASt.site.	IN	 A
+
+
+------------
+DNS Response
+------------
+
+;; opcode: QUERY, status: NOERROR, id: 42722
+;; flags: qr aa cd; QUERY: 1, ANSWER: 1, AUTHORITY: 2, ADDITIONAL: 2
+
+;; QUESTION SECTION:
+;DbRBK3oRgo2pS95UkjGG41ci6fQXE9nki.oASt.site.	IN	 A
+
+;; ANSWER SECTION:
+DbRBK3oRgo2pS95UkjGG41ci6fQXE9nki.oASt.site.	3600	IN	A	178.128.16.97
+
+;; AUTHORITY SECTION:
+DbRBK3oRgo2pS95UkjGG41ci6fQXE9nki.oASt.site.	3600	IN	NS	ns1.oast.site.
+DbRBK3oRgo2pS95UkjGG41ci6fQXE9nki.oASt.site.	3600	IN	NS	ns2.oast.site.
+
+;; ADDITIONAL SECTION:
+ns1.oast.site.	3600	IN	A	178.128.16.97
+ns2.oast.site.	3600	IN	A	178.128.16.97
+
+
+[dbrBK3orgo2pS95uKjgg41CI6FqxE9nKi] Received DNS interaction (AAAA) from 172.253.198.217 at 2026-11-13 07:26:47
+-----------
+DNS Request
+-----------
+
+;; opcode: QUERY, status: NOERROR, id: 17012
+;; flags: cd; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;dbrBK3orgo2pS95uKjgg41CI6FqxE9nKi.OAst.sItE.	IN	 AAAA
+
+
+------------
+DNS Response
+------------
+
+;; opcode: QUERY, status: NOERROR, id: 17012
+;; flags: qr aa cd; QUERY: 1, ANSWER: 1, AUTHORITY: 2, ADDITIONAL: 2
+
+;; QUESTION SECTION:
+;dbrBK3orgo2pS95uKjgg41CI6FqxE9nKi.OAst.sItE.	IN	 AAAA
+
+;; ANSWER SECTION:
+dbrBK3orgo2pS95uKjgg41CI6FqxE9nKi.OAst.sItE.	3600	IN	A	178.128.16.97
+
+;; AUTHORITY SECTION:
+dbrBK3orgo2pS95uKjgg41CI6FqxE9nKi.OAst.sItE.	3600	IN	NS	ns1.oast.site.
+dbrBK3orgo2pS95uKjgg41CI6FqxE9nKi.OAst.sItE.	3600	IN	NS	ns2.oast.site.
+
+;; ADDITIONAL SECTION:
+ns1.oast.site.	3600	IN	A	178.128.16.97
+ns2.oast.site.	3600	IN	A	178.128.16.97
+
+
+[dbrbk3orgo2ps95ukjgg41ci6fqxe9nki] Received HTTP interaction from 43.203.67.118 at 2026-11-13 07:26:47
+------------
+HTTP Request
+------------
+
+GET /uiinclude HTTP/1.1
+Host: dbrbk3orgo2ps95ukjgg41ci6fqxe9nki.oast.site
+Accept: text/html, image/gif, image/jpeg, */*; q=0.2
+Connection: keep-alive
+User-Agent: Java/17.0.20.1
+
+
+
+-------------
+HTTP Response
+-------------
+
+HTTP/1.1 200 OK
+Connection: close
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Authorization
+Access-Control-Allow-Origin: *
+Content-Type: text/html; charset=utf-8
+Server: oast.site
+X-Interactsh-Version: 1.3.0
+
+<html><head></head><body>ikn9exqf6ic14ggjku59sp2ogro3kbrbd</body></html>
+
+[dbrbk3orgo2ps95ukjgg41ci6fqxe9nki] Received HTTP interaction from 43.203.67.118 at 2026-11-13 07:26:47
+------------
+HTTP Request
+------------
+
+GET /uiinclude HTTP/1.1
+Host: dbrbk3orgo2ps95ukjgg41ci6fqxe9nki.oast.site
+Accept: text/html, image/gif, image/jpeg, */*; q=0.2
+Connection: keep-alive
+User-Agent: Java/17.0.20.1
+
+
+
+-------------
+HTTP Response
+-------------
+
+HTTP/1.1 200 OK
+Connection: close
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Authorization
+Access-Control-Allow-Origin: *
+Content-Type: text/html; charset=utf-8
+Server: oast.site
+X-Interactsh-Version: 1.3.0
+
+<html><head></head><body>ikn9exqf6ic14ggjku59sp2ogro3kbrbd</body></html>
+
+[dbrbk3orgo2ps95ukjgg41ci6fqxe9nki] Received HTTP interaction from 43.203.67.118 at 2026-11-13 07:27:10
+------------
+HTTP Request
+------------
+
+GET /uiinclude HTTP/1.1
+Host: dbrbk3orgo2ps95ukjgg41ci6fqxe9nki.oast.site
+Accept: text/html, image/gif, image/jpeg, */*; q=0.2
+Connection: keep-alive
+User-Agent: Java/17.0.20.1
+
+
+
+-------------
+HTTP Response
+-------------
+
+HTTP/1.1 200 OK
+Connection: close
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Authorization
+Access-Control-Allow-Origin: *
+Content-Type: text/html; charset=utf-8
+Server: oast.site
+X-Interactsh-Version: 1.3.0
+
+<html><head></head><body>ikn9exqf6ic14ggjku59sp2ogro3kbrbd</body></html>
+
+[DBrBK3orgo2pS95uKjGG41CI6FQXe9nki] Received DNS interaction (A) from 172.253.185.209 at 2026-11-13 07:36:18
+-----------
+DNS Request
+-----------
+
+;; opcode: QUERY, status: NOERROR, id: 2356
+;; flags: cd; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;DBrBK3orgo2pS95uKjGG41CI6FQXe9nki.OAst.SiTe.	IN	 A
+
+
+------------
+DNS Response
+------------
+
+;; opcode: QUERY, status: NOERROR, id: 2356
+;; flags: qr aa cd; QUERY: 1, ANSWER: 1, AUTHORITY: 2, ADDITIONAL: 2
+
+;; QUESTION SECTION:
+;DBrBK3orgo2pS95uKjGG41CI6FQXe9nki.OAst.SiTe.	IN	 A
+
+;; ANSWER SECTION:
+DBrBK3orgo2pS95uKjGG41CI6FQXe9nki.OAst.SiTe.	3600	IN	A	178.128.16.97
+
+;; AUTHORITY SECTION:
+DBrBK3orgo2pS95uKjGG41CI6FQXe9nki.OAst.SiTe.	3600	IN	NS	ns1.oast.site.
+DBrBK3orgo2pS95uKjGG41CI6FQXe9nki.OAst.SiTe.	3600	IN	NS	ns2.oast.site.
+
+;; ADDITIONAL SECTION:
+ns1.oast.site.	3600	IN	A	178.128.16.97
+ns2.oast.site.	3600	IN	A	178.128.16.97
+
+
+[DbRBk3OrGO2ps95UKJgg41ci6FQXe9NKI] Received DNS interaction (AAAA) from 172.253.199.154 at 2026-11-13 07:36:18
+-----------
+DNS Request
+-----------
+
+;; opcode: QUERY, status: NOERROR, id: 28179
+;; flags: cd; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;DbRBk3OrGO2ps95UKJgg41ci6FQXe9NKI.OaSt.sITE.	IN	 AAAA
+
+
+------------
+DNS Response
+------------
+
+;; opcode: QUERY, status: NOERROR, id: 28179
+;; flags: qr aa cd; QUERY: 1, ANSWER: 1, AUTHORITY: 2, ADDITIONAL: 2
+
+;; QUESTION SECTION:
+;DbRBk3OrGO2ps95UKJgg41ci6FQXe9NKI.OaSt.sITE.	IN	 AAAA
+
+;; ANSWER SECTION:
+DbRBk3OrGO2ps95UKJgg41ci6FQXe9NKI.OaSt.sITE.	3600	IN	A	178.128.16.97
+
+;; AUTHORITY SECTION:
+DbRBk3OrGO2ps95UKJgg41ci6FQXe9NKI.OaSt.sITE.	3600	IN	NS	ns1.oast.site.
+DbRBk3OrGO2ps95UKJgg41ci6FQXe9NKI.OaSt.sITE.	3600	IN	NS	ns2.oast.site.
+
+;; ADDITIONAL SECTION:
+ns1.oast.site.	3600	IN	A	178.128.16.97
+ns2.oast.site.	3600	IN	A	178.128.16.97
+
+
+[dbrbk3orgo2ps95ukjgg41ci6fqxe9nki] Received HTTP interaction from 43.203.67.118 at 2026-11-13 07:36:19
+------------
+HTTP Request
+------------
+
+GET /uiinclude HTTP/1.1
+Host: dbrbk3orgo2ps95ukjgg41ci6fqxe9nki.oast.site
+Accept: text/html, image/gif, image/jpeg, */*; q=0.2
+Connection: keep-alive
+User-Agent: Java/17.0.20.1
+
+
+
+-------------
+HTTP Response
+-------------
+
+HTTP/1.1 200 OK
+Connection: close
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Authorization
+Access-Control-Allow-Origin: *
+Content-Type: text/html; charset=utf-8
+Server: oast.site
+X-Interactsh-Version: 1.3.0
+
+<html><head></head><body>ikn9exqf6ic14ggjku59sp2ogro3kbrbd</body></html>
+
