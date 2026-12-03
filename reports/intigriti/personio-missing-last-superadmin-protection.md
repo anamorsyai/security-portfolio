@@ -3,9 +3,10 @@
 | | |
 |---|---|
 | **Vendor / Program** | Intigriti — Personio (`PERSONIO-H6GV0IS5`) |
-| **Date reported** | May 2026 (status change recorded 26 May 2026) |
-| **Status** | Closed — **Not Applicable** |
-| **Severity** | Not rated |
+| **Date reported** | 7 May 2026, 17:01 EET |
+| **Status** | Closed — **Not Applicable** (26 May 2026), then **Archived** (10 Jun 2026) |
+| **Severity** | **High** (platform-rated) |
+| **Type** | Improper Access Control — `*.app.personio.com/role-settings` |
 | **CWE** | CWE-862 (Missing Authorization) — as classified by the researcher |
 | **Bounty** | — |
 | **Researcher** | moelmorsy_official (Intigriti) |
@@ -50,5 +51,9 @@ No PoC assets preserved for this report.
 
 | Date | Event |
 |---|---|
-| May 2026 | Report `PERSONIO-H6GV0IS5` submitted to Intigriti (Personio) |
+| 7 May 2026 | Report `PERSONIO-H6GV0IS5` submitted to Intigriti (Personio) |
 | 26 May 2026 | Status changed to Closed / Not Applicable |
+| 10 Jun 2026 | Status changed to Archived |
+
+*Verified live on Intigriti (researcher inbox, 3 Dec 2026): this is the
+account's only submission — "1 of 1 item shown", no others exist.*
