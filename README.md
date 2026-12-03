@@ -64,16 +64,13 @@ From zero to paid bug bounty hunter — the full story, dated and documented:
 
 Full write-ups, timelines and evidence links: [`reports/`](reports/).
 
-## Labs — in progress
+## Labs
 
-Accounts exist on the three major web-security lab platforms; progress lists
-are being compiled after sign-in and will be added here.
-
-| Platform | Status |
-|---|---|
-| PortSwigger Web Security Academy | Account exists — progress to be added |
-| TryHackMe | Account exists — progress to be added |
-| HackTheBox | Account exists — progress to be added |
+| Platform | Profile | Progress (verified live 3 Dec 2026) |
+|---|---|---|
+| PortSwigger Web Security Academy | anamorsyai@gmail.com | Sign-in pending — saved password rejected; progress to be added |
+| TryHackMe | [anamorsyai](https://tryhackme.com/p/anamorsyai) | **[PATHFINDER]**, Level 3 [0x3], Top 35% — 944 points, 12 rooms completed, 4 badges (3 Day Streak, Raffle Royalty, Webbed, First Four). Joined Mar 2025. Rooms: How Websites Work, DNS in Detail, What is Networking?, Offensive Security Intro, Defensive Security Intro, Careers in Cyber, XSS, Hydra, HTTP in Detail, Nmap Live Host Discovery. Path: Web Fundamentals (Legacy). |
+| HackTheBox | anamorsyai@gmail.com | Sign-in pending — cloud IP rate-limited by HTB; retrying from the phone browser |
 
 ## Publications
 
