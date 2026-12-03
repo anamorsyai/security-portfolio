@@ -31,6 +31,15 @@ before authentication was complete.
 reset. What the surviving record establishes is the title, the acceptance,
 and the payment.*
 
+> **Write-up:** the author published the same technique as a story —
+> ["How I Bypassed 2FA by Mutating My Profile Phone Number in Graphql Request"](https://medium.com/@anamorsyai/how-i-bypassed-2fa-by-mutating-my-profile-phone-number-in-graphql-request-b8d23efa0a95)
+> (Medium, 19 May 2026): a GraphQL profile-phone mutation, accepted with a
+> pre-authentication token, redirecting the 2FA code to an attacker-controlled
+> number — against a target holding employee schedules, payroll and HR
+> records. The technique and target profile match this report, which
+> corroborates the attribution of the payment to ESP-406 (still marked
+> likely, not confirmed, until the payment record is checked).
+
 ## Impact
 
 2FA bypass: an attacker who could obtain or craft the pre-authentication
