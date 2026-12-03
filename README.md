@@ -4,7 +4,12 @@
 > actually exploited: by reading the code paths, testing the assumptions, and
 > proving the impact — then I write it up so it can be fixed.
 
-**Handles:** HackerOne / Bugcrowd `s3ck1llr` · Intigriti `moelmorsy_official`
+**Handles:** [HackerOne](https://hackerone.com/s3ck1llr) / Bugcrowd `s3ck1llr` · Intigriti `moelmorsy_official` · [Medium @anamorsyai](https://medium.com/@anamorsyai)
+
+## My journey
+
+From zero to paid bug bounty hunter — the full story, dated and documented:
+[`JOURNEY.md`](JOURNEY.md).
 
 ![Reports](https://img.shields.io/badge/reports-20-blue)
 ![Vendors](https://img.shields.io/badge/vendors-11-orange)
@@ -17,7 +22,7 @@
 | **Vulnerability reports** | **20** |
 | **Vendors / programs** | **11** |
 | **Total bounties confirmed** | **[REDACTED]** |
-| **Paid bounties** | **3** |
+| **Paid reports** | **4** (from 3 vendors) |
 | **Reports fixed by vendors** | **4** — every paid report (Homebase, TalentLMS, Pyrus ×2) |
 | **Focus areas** | Authentication & session management, access control (IDOR / BAC), information disclosure, token handling, XSS / HTML injection |
 
@@ -72,10 +77,20 @@ are being compiled after sign-in and will be added here.
 
 ## Publications
 
+- **"How I Bypassed 2FA Reconfiguration Using Response Manipulation — My First Bug Bounty"** —
+  Medium, 9 Apr 2026. The TalentLMS 2FA bypass, told as a story — including
+  the eight months of failures before it.
+  [Read it](https://medium.com/@anamorsyai/how-i-bypassed-2fa-reconfiguration-using-response-manipulation-my-first-bug-bounty-d98316799010) ·
+  [report](reports/talentlms/2fa-reconfiguration-password-bypass.md)
+- **"The Session That Never Dies: Session Fixation & Hijacking on a Real Target"** —
+  Medium, 15 Apr 2026. The Cleeng session-fixation finding.
+  [Read it](https://medium.com/@anamorsyai/the-session-that-never-dies-session-fixation-hijacking-on-a-real-target-94202fb13a74) ·
+  [report](reports/cleeng/session-fixation-insufficient-invalidation.md)
 - **"How I Bypassed 2FA by Mutating My Profile Phone Number in Graphql Request"** —
-  Medium, May 2026. A write-up of a 2FA bypass found by mutating the profile
-  phone number in a GraphQL request.
-  (Story URL to be added.)
+  Medium, 19 May 2026. A GraphQL profile-phone mutation that completely
+  bypassed 2FA — the same technique as the Homebase finding in this repo.
+  [Read it](https://medium.com/@anamorsyai/how-i-bypassed-2fa-by-mutating-my-profile-phone-number-in-graphql-request-b8d23efa0a95) ·
+  [report](reports/homebase/esp-406-preauth-jwt-2fa-bypass.md)
 - **"Inside the Hacker Mind" / "From Zero to Hired"** — a free, 380+ page
   cybersecurity book written as one continuous Red vs Blue story: networks,
   Linux, Windows/AD, web & SQLi, reverse engineering, crypto, mobile,
@@ -108,6 +123,7 @@ nothing is invented to fill the gaps.
 ```
 .
 ├── README.md
+├── JOURNEY.md                # the journey, as a CV narrative
 ├── LICENSE
 ├── reports/                  # one write-up per report (20)
 │   ├── cleeng/
