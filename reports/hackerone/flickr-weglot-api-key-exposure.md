@@ -3,8 +3,8 @@
 | | |
 |---|---|
 | **Vendor / Program** | HackerOne — Flickr |
-| **Date reported** | 20 Apr 2026 |
-| **Status** | Closed — **Duplicate / Informative** |
+| **Date reported** | 20 Apr 2026, 17:23 UTC |
+| **Status** | Closed — **Duplicate / Informative** (22 Apr 2026, 00:48 UTC) |
 | **Severity** | Informative (vendor classification) |
 | **CWE** | CWE-200 (Exposure of Sensitive Information to an Unauthorized Actor) — as classified by the researcher |
 | **Bounty** | — |
@@ -47,5 +47,8 @@ No PoC assets preserved for this report.
 
 | Date | Event |
 |---|---|
-| 20 Apr 2026 | Report #3685609 submitted to HackerOne (Flickr) |
-| 22 Apr 2026 | Closed as Duplicate by pdokas (duplicate of #3019969, informative) |
+| 20 Apr 2026, 17:23 UTC | Report #3685609 submitted to HackerOne (Flickr) |
+| 22 Apr 2026, 00:48 UTC | Closed as Duplicate by pdokas (duplicate of #3019969, informative) |
+
+*Verified live on HackerOne (signed-in inbox, 3 Dec 2026): this is the
+account's only submission — "All" view count 1, no others in any state.*
