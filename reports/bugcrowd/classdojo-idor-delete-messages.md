@@ -9,7 +9,12 @@
 | **CWE** | CWE-639 (Authorization Bypass Through User-Controlled Key) |
 | **Bounty** | — (no bounty, no points) |
 | **Researcher** | s3ck1llr (Bugcrowd) |
-| **References** | Gmail `19d9c013cd526401` (submission receipt, 17 Apr 2026), `19dd9f2c11530fcd` (closed, 29 Apr 2026). Submission ID `c41635c2-cc58-402d-9b8b-09d1935f7dba`. VRT: Broken Access Control > IDOR > Modify Sensitive Information. |
+| **References** | Gmail `19d9c013cd526401` (submission receipt, 17 Apr 2026), `19dd9f2c11530fcd` (closed, 29 Apr 2026). Submission ID `c41635c2-cc58-402d-9b8b-09d1935f7dba`. VRT: Broken Access Control > IDOR > Modify Sensitive Information. Target: `https://teach.classdojo.com` (Web App). |
+
+*Verified live on Bugcrowd (submissions list, 3 Dec 2026): this is the
+account's only submission — "1 result matching search", Duplicate 1, all
+other states 0. Profile: 1 vulnerability, 0 points, Signal 50. The
+submission was reproducible but is considered informational.*
 
 ## Summary
 
