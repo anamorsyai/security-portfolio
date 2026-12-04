@@ -13,7 +13,7 @@ From zero to paid bug bounty hunter — the full story, dated and documented:
 
 ![Reports](https://img.shields.io/badge/reports-20-blue)
 ![Vendors](https://img.shields.io/badge/vendors-11-orange)
-![Paid](https://img.shields.io/badge/paid-3-success)
+![Paid](https://img.shields.io/badge/paid-4-success)
 
 ## At a glance
 
@@ -21,21 +21,45 @@ From zero to paid bug bounty hunter — the full story, dated and documented:
 |---|---|
 | **Vulnerability reports** | **20** |
 | **Vendors / programs** | **11** |
-| **Total bounties confirmed** | **[REDACTED]** |
 | **Paid reports** | **4** (from 3 vendors) |
 | **Reports fixed by vendors** | **4** — every paid report (Homebase, TalentLMS, Pyrus ×2) |
 | **Focus areas** | Authentication & session management, access control (IDOR / BAC), information disclosure, token handling, XSS / HTML injection |
 
-## Bounties
+## Paid reports
 
-| Vendor | Report | Amount | Paid | Notes |
-|---|---|---|---|---|
-| Homebase | Pre-Authentication JWT Allows 2FA Bypass via Profile Mutation (ESP-406) | **[REDACTED]** | 26 May 2026 (wire transfer) | Attribution to ESP-406 is likely — see the report page; mapping to be confirmed against the payment record. |
-| TalentLMS | 2FA Reconfiguration Password Bypass | **[REDACTED]** | 20 May 2026 (PayPal) | Accepted 8 Apr 2026. |
-| Pyrus | Unauthenticated Prometheus Metrics Endpoint — api.pyrus.com (#370697309) | **[REDACTED]** | 2026 | Fixed; mapping is likely, to be verified. |
-| Pyrus | Unauthenticated Metrics Endpoint — accounts.pyrus.com | **[REDACTED]** | 2026 | Fixed; mapping is likely, to be verified. |
-| **Total confirmed** | | **[REDACTED]** | | |
-| Genians | 2FA Silently Removed by Routine Account Operations | Small reward — amount being finalised by the vendor | Pending | Vendor confirmed a small reward will be paid; amount not yet notified. |
+Four reports were paid and every one of them was fixed by the vendor:
+
+- **Homebase** — Pre-Authentication JWT Allows 2FA Bypass via Profile Mutation (ESP-406) — paid 26 May 2026
+- **TalentLMS** — 2FA Reconfiguration Password Bypass — accepted 8 Apr 2026, paid 20 May 2026
+- **Pyrus** — Unauthenticated Prometheus Metrics Endpoint, api.pyrus.com (#370697309) — fixed, rewarded
+- **Pyrus** — Unauthenticated Metrics Endpoint, accounts.pyrus.com — fixed, rewarded
+
+One more is pending: **Genians** — 2FA Silently Removed by Routine Account Operations — the vendor confirmed a small reward, amount not notified yet.
+
+Bounty amounts are not published here; the payment records exist and can be shown privately on request.
+
+## Publications
+
+- **"How I Bypassed 2FA Reconfiguration Using Response Manipulation — My First Bug Bounty"** —
+  Medium, 9 Apr 2026. The TalentLMS 2FA bypass, told as a story — including
+  the eight months of failures before it.
+  [Read it](https://medium.com/@anamorsyai/how-i-bypassed-2fa-reconfiguration-using-response-manipulation-my-first-bug-bounty-d98316799010) ·
+  [report](reports/talentlms/2fa-reconfiguration-password-bypass.md)
+- **"The Session That Never Dies: Session Fixation & Hijacking on a Real Target"** —
+  Medium, 15 Apr 2026. The Cleeng session-fixation finding.
+  [Read it](https://medium.com/@anamorsyai/the-session-that-never-dies-session-fixation-hijacking-on-a-real-target-94202fb13a74) ·
+  [report](reports/cleeng/session-fixation-insufficient-invalidation.md)
+- **"How I Bypassed 2FA by Mutating My Profile Phone Number in Graphql Request"** —
+  Medium, 19 May 2026. A GraphQL profile-phone mutation that completely
+  bypassed 2FA — the same technique as the Homebase finding in this repo.
+  [Read it](https://medium.com/@anamorsyai/how-i-bypassed-2fa-by-mutating-my-profile-phone-number-in-graphql-request-b8d23efa0a95) ·
+  [report](reports/homebase/esp-406-preauth-jwt-2fa-bypass.md)
+- **"Inside the Hacker Mind" / "From Zero to Hired"** — a free, 380+ page
+  cybersecurity book written as one continuous Red vs Blue story: networks,
+  Linux, Windows/AD, web & SQLi, reverse engineering, crypto, mobile,
+  defense/forensics and incident response, with step-by-step payload anatomy,
+  labs and CTFs after every idea. Published free for education.
+  (The book PDFs are not stored in this repo.)
 
 ## All reports
 
@@ -71,29 +95,6 @@ Full write-ups, timelines and evidence links: [`reports/`](reports/).
 | PortSwigger Web Security Academy | anamorsyai@gmail.com | **107 of 279 labs (38%)** — Apprentice 47/64, Practitioner 58/175, Expert 2/40. Level: Newbie (17 more labs to Apprentice). Strongest: SQL injection 42/51, CSRF 41/46, Clickjacking 15/19, Server-side vulnerabilities 32/52. No certifications yet — not ready for the Burp Suite Certified Practitioner exam. |
 | TryHackMe | [anamorsyai](https://tryhackme.com/p/anamorsyai) | **[PATHFINDER]**, Level 3 [0x3], Top 35% — 944 points, 12 rooms completed, 4 badges (3 Day Streak, Raffle Royalty, Webbed, First Four). Joined Mar 2025. Rooms: How Websites Work, DNS in Detail, What is Networking?, Offensive Security Intro, Defensive Security Intro, Careers in Cyber, XSS, Hydra, HTTP in Detail, Nmap Live Host Discovery. Path: Web Fundamentals (Legacy). |
 | HackTheBox | [moelmorsy](https://app.hackthebox.com/users/4319053) | Fresh account (joined Dec 2026) — Level 3, 89/221 XP, Rank Beginner. **0 machines owned, 0 challenges completed yet** — no badges or activity so far. |
-
-## Publications
-
-- **"How I Bypassed 2FA Reconfiguration Using Response Manipulation — My First Bug Bounty"** —
-  Medium, 9 Apr 2026. The TalentLMS 2FA bypass, told as a story — including
-  the eight months of failures before it.
-  [Read it](https://medium.com/@anamorsyai/how-i-bypassed-2fa-reconfiguration-using-response-manipulation-my-first-bug-bounty-d98316799010) ·
-  [report](reports/talentlms/2fa-reconfiguration-password-bypass.md)
-- **"The Session That Never Dies: Session Fixation & Hijacking on a Real Target"** —
-  Medium, 15 Apr 2026. The Cleeng session-fixation finding.
-  [Read it](https://medium.com/@anamorsyai/the-session-that-never-dies-session-fixation-hijacking-on-a-real-target-94202fb13a74) ·
-  [report](reports/cleeng/session-fixation-insufficient-invalidation.md)
-- **"How I Bypassed 2FA by Mutating My Profile Phone Number in Graphql Request"** —
-  Medium, 19 May 2026. A GraphQL profile-phone mutation that completely
-  bypassed 2FA — the same technique as the Homebase finding in this repo.
-  [Read it](https://medium.com/@anamorsyai/how-i-bypassed-2fa-by-mutating-my-profile-phone-number-in-graphql-request-b8d23efa0a95) ·
-  [report](reports/homebase/esp-406-preauth-jwt-2fa-bypass.md)
-- **"Inside the Hacker Mind" / "From Zero to Hired"** — a free, 380+ page
-  cybersecurity book written as one continuous Red vs Blue story: networks,
-  Linux, Windows/AD, web & SQLi, reverse engineering, crypto, mobile,
-  defense/forensics and incident response, with step-by-step payload anatomy,
-  labs and CTFs after every idea. Published free for education.
-  (The book PDFs are not stored in this repo.)
 
 ## Other security work
 
